@@ -1,9 +1,7 @@
-// @ts-ignore
-export const handleIpc = (ipc: unknown): void => {
+export const handleIpc = (_ipc: unknown): void => {
   // TODO
 }
 
-// @ts-ignore
-export const unhandleIpc = (ipc: unknown): void => {
+export const unhandleIpc = (_ipc: unknown): void => {
   // TODO
 }

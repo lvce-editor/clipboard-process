@@ -7,7 +7,7 @@ import { closeStdin, writeToProcessStdin } from '../WriteToProcessStdin/WriteToP
 
 export const exec = async (
   command: string,
-  args: readonly any[],
+  args: readonly string[],
   stdin: string,
   stdio: ['pipe', 'ignore', 'ignore'],
 ): Promise<ExecResult> => {
