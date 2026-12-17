@@ -5,12 +5,7 @@ import { NotAllowedError } from '../NotAllowedError/NotAllowedError.ts'
 import { waitForProcessToExit } from '../WaitForProcessToExit/WaitForProcessToExit.ts'
 import { closeStdin, writeToProcessStdin } from '../WriteToProcessStdin/WriteToProcessStdin.ts'
 
-export const exec = async (
-  command: string,
-  args: readonly string[],
-  stdin: string,
-  stdio: ['pipe', 'ignore', 'ignore'],
-): Promise<ExecResult> => {
+export const exec = async (command: string, args: readonly string[], stdin: string, stdio: ['pipe', 'ignore', 'ignore']): Promise<ExecResult> => {
   if (!isAllowedCommand(command)) {
     throw new NotAllowedError(command)
   }
